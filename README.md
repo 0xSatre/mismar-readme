@@ -1,4 +1,4 @@
-<img alt="SATRE Trade: trade any coin from your phone, keep your keys" src="media/banner-dark.png">
+<img alt="Mismar by SATRE: trade any coin from your phone, keep your keys" src="media/banner-dark.png">
 
 <p align="center">
   <a href="LICENSE.md"><img alt="License: Sustainable Use" src="https://img.shields.io/badge/license-Sustainable%20Use-7a6fd0?style=flat-square"></a>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>The trading terminal for your phone that you run yourself.</b><br>
+  <b>Mismar by SATRE: the trading terminal for your phone that you run yourself.</b><br>
   Check a coin before you buy it. Set how it sells. Go to sleep.
 </p>
 
@@ -23,7 +23,7 @@
   <a href="media/film-all-chains.mp4"><b>All your chains</b></a> ·
   <a href="media/film-check-first.mp4"><b>Check first</b></a> ·
   <a href="media/film-traders-night.mp4"><b>A trader’s night</b></a>
-  <br><sub>The real app on demo data: simulated wallets, nothing signed or sent. The Safety cards in “Check first” are live checks of 12 December 2026.</sub>
+  <br><sub>Mismar was called SATRE Trade until December 2026: the app’s own screens still show the old name in places. The real app on demo data: simulated wallets, nothing signed or sent. The Safety cards in “Check first” are live checks of 12 December 2026.</sub>
 </p>
 
 ## What it does
@@ -100,7 +100,7 @@ What your trading wallet made, from the last 24 hours to all time, and every exi
 
 <br clear="left">
 
-## SATRE AI
+## The AI part
 
 There is also a closed AI part, by subscription. It is not in this repo, and the app works fully without it.
 
@@ -159,12 +159,12 @@ Buy and sell, exit plans and safety checks work on all eight:
 - **Your keys stay with you.** The trading wallet’s key lives in the signer, a service you run yourself. The app never stores it or signs with it; it shows the 24 words only when you create or export the wallet, with Face ID.
 - **You approve every buy.** Face ID on your phone approves the buy and its exit plan. The signer checks, simulates and signs exactly that, and later sells only within the plan you approved.
 - **No fee of ours.** The code adds no fee of its own, on Hyperliquid too, and the signer refuses a trade that sends your money anywhere but back to you, apart from pool, exchange and network fees.
-- **Your other wallets are read-only.** SATRE trades from its own trading wallet. The others it only reads; it never asks for their keys.
+- **Your other wallets are read-only.** Mismar trades from its own trading wallet. The others it only reads; it never asks for their keys.
 - **Checks lower the risk; they don’t remove it.** New coins can go to zero in minutes. Trade what you can lose. This is not financial advice.
 
 ## Run it yourself
 
-**Coming soon.** SATRE Trade will install with one command on a server you control, and your phone will open it as an app. There is nothing to download yet: this page is a preview.
+**Coming soon.** Mismar will install with one command on a server you control, and your phone will open it as an app. There is nothing to download yet: this page is a preview.
 
 **You will need:**
 
@@ -177,9 +177,9 @@ Buy and sell, exit plans and safety checks work on all eight:
 
 <br>
 
-**What will it cost?** SATRE takes no fee. You pay for your server, and the network and pool fees of your trades.
+**What will it cost?** Mismar takes no fee. You pay for your server, and the network and pool fees of your trades.
 
-**Android?** SATRE is built and tested for Safari on iPhone. Other phones are untested.
+**Android?** Mismar is built and tested for Safari on iPhone. Other phones are untested.
 
 **Windows?** There is no Windows installer yet.
 
@@ -189,10 +189,10 @@ Buy and sell, exit plans and safety checks work on all eight:
 
 ## Stay safe
 
-- **There is no SATRE download yet.** If someone offers you an installer, an app or an `.exe` today, it is a scam.
-- **Nobody from SATRE will ever ask for your 24 words, your keys or a token.** Anyone who does is a scammer.
+- **There is no Mismar download yet.** If someone offers you an installer, an app or an `.exe` today, it is a scam.
+- **Nobody from Mismar will ever ask for your 24 words, your keys or a token.** Anyone who does is a scammer.
 
 ## License
 
-SATRE Trade is free to use, change and share. Selling it, or selling services built on it (hosting, setup,
+Mismar is free to use, change and share. Selling it, or selling services built on it (hosting, setup,
 subscriptions, support), is not allowed. Full terms: [LICENSE.md](LICENSE.md) (Sustainable Use License 1.0).

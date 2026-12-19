@@ -2,10 +2,10 @@
 
 Copyright 2026 SATRE
 
-SATRE-Trade is free to use, change and share at no charge. Selling it, or selling services built on it
+Mismar by SATRE is free to use, change and share at no charge. Selling it, or selling services built on it
 (hosting, setup, subscriptions, support), is not allowed. The full terms are below.
 
-Third party components included in SATRE-Trade keep the licenses their owners gave them.
+Third party components included in Mismar keep the licenses their owners gave them.
 
 ## Sustainable Use License
 
